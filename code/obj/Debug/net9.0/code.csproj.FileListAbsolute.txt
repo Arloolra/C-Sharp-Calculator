@@ -1,0 +1,14 @@
+/Users/MichaelandChiron/Desktop/code/bin/Debug/net9.0/code
+/Users/MichaelandChiron/Desktop/code/bin/Debug/net9.0/code.deps.json
+/Users/MichaelandChiron/Desktop/code/bin/Debug/net9.0/code.runtimeconfig.json
+/Users/MichaelandChiron/Desktop/code/bin/Debug/net9.0/code.dll
+/Users/MichaelandChiron/Desktop/code/bin/Debug/net9.0/code.pdb
+/Users/MichaelandChiron/Desktop/code/obj/Debug/net9.0/code.GeneratedMSBuildEditorConfig.editorconfig
+/Users/MichaelandChiron/Desktop/code/obj/Debug/net9.0/code.AssemblyInfoInputs.cache
+/Users/MichaelandChiron/Desktop/code/obj/Debug/net9.0/code.AssemblyInfo.cs
+/Users/MichaelandChiron/Desktop/code/obj/Debug/net9.0/code.csproj.CoreCompileInputs.cache
+/Users/MichaelandChiron/Desktop/code/obj/Debug/net9.0/code.dll
+/Users/MichaelandChiron/Desktop/code/obj/Debug/net9.0/refint/code.dll
+/Users/MichaelandChiron/Desktop/code/obj/Debug/net9.0/code.pdb
+/Users/MichaelandChiron/Desktop/code/obj/Debug/net9.0/code.genruntimeconfig.cache
+/Users/MichaelandChiron/Desktop/code/obj/Debug/net9.0/ref/code.dll
